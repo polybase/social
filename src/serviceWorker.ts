@@ -109,7 +109,7 @@ function checkValidServiceWorker(swUrl: string, config?: Config) {
     headers: { 'Service-Worker': 'script' },
   })
     .then((response) => {
-      // Ensure service worker exists, and that we really are getting a JS file.
+      // Ensure the service worker exists and that we are really getting a JS file.
       const contentType = response.headers.get('content-type')
       if (
         response.status === 404 ||
